@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+cinemind_history.db
+IMDB Dataset.csv
